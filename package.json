@@ -95,7 +95,7 @@
     "vfile": "^6.0.3",
     "workerpool": "^10.0.3",
     "ws": "^8.23.4",
-    "yargs": "^18.2.0"
+    "yargs": "^18.2.1"
   },
   "devDependencies": {
     "@types/d3": "^7.4.3",
