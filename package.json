@@ -85,7 +85,7 @@
     "rfdc": "^1.4.1",
     "satori": "^0.64.3",
     "serve-handler": "^6.1.8",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "shiki": "^4.5.0",
     "source-map-support": "^0.5.21",
     "to-vfile": "^8.0.0",
